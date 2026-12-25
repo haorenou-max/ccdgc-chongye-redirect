@@ -1,8 +1,8 @@
-# ccdgc.chongye.vip → ccdgc.ojie.cc 跳转页
+# 已停用：ccdgc.chongye.vip 跳转页
 
-本仓库只做一件事：把 `https://ccdgc.chongye.vip/*` 跳转到 `https://ccdgc.ojie.cc/*`（保留路径与查询参数）。
+本仓库最初用于把 `ccdgc.chongye.vip` 跳转到 `ccdgc.ojie.cc`，现已停用：
 
-- `index.html`：JS 立即跳转 + `<meta refresh>` + 手动链接，三重兜底
-- `CNAME`：`ccdgc.chongye.vip`
+- 主站 `haorenou-max/ccdgc-baguazhou-site` 已直接绑定 `ccdgc.chongye.vip`
+- 本仓库的 GitHub Pages 已关闭
 
-实际站点在 `haorenou-max/ccdgc-baguazhou-site`。
+保留此仓库仅作记录，不再提供任何页面。
